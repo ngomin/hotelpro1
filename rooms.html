@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý & Đặt phòng</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">🏨 HotelPro</div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="active"><a href="rooms.html">Quản lý & Đặt phòng</a></li>
+            <li><a href="checkin.html">Check-in</a></li>
+            <li><a href="invoice.html">Thanh toán</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+        <div class="topbar">
+            <h1>Quản lý & Đặt phòng</h1>
+        </div>
+
+        <div class="section">
+
+            <h2>Thông tin khách hàng</h2>
+
+            <input type="text" id="cusName" placeholder="Tên khách hàng">
+            <input type="text" id="cusPhone" placeholder="Số điện thoại">
+
+            <h2>Chọn phòng</h2>
+
+            <select id="roomType" onchange="showRoomPrice()">
+    <option value="">-- Chọn loại phòng --</option>
+    <option value="Standard">Standard</option>
+    <option value="Deluxe">Deluxe</option>
+    <option value="VIP">VIP</option>
+</select>
+
+<input type="text" id="roomPrice" placeholder="Giá phòng" readonly>
+
+            <select id="roomSelect"></select>
+
+            <button onclick="addBooking()">Đặt phòng</button>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

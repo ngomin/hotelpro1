@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">🏨 HotelPro</div>
+        <ul>
+            <li class="active"><a href="index.html">Dashboard</a></li>
+            <li><a href="rooms.html">Quản lý & Đặt phòng</a></li>
+            <li><a href="checkin.html">Check-in</a></li>
+            <li><a href="invoice.html">Thanh toán</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <div class="topbar">
+            <h1>Hotel Management Dashboard</h1>
+            <div>👤 Admin</div>
+        </div>
+
+        <div class="cards">
+
+            <div class="card gradient1">
+                <h3>Tổng phòng</h3>
+                <h2 id="totalRooms">0</h2>
+            </div>
+
+            <div class="card gradient2">
+                <h3>Tổng Booking</h3>
+                <h2 id="totalBookings">0</h2>
+            </div>
+
+            <div class="card gradient3">
+                <h3>Khách hàng</h3>
+                <h2 id="totalCustomers">0</h2>
+            </div>
+
+            <div class="card gradient4">
+                <h3>Trạng thái hệ thống</h3>
+                <h2>Hoạt động</h2>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

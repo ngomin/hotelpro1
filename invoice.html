@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hóa Đơn Thanh Toán</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">🏨 HotelPro</div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="rooms.html">Quản lý & Đặt phòng</a></li>
+            <li><a href="checkin.html">Check-in</a></li>
+            <li class="active"><a href="invoice.html">Thanh toán</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+        <div class="section invoice-box">
+
+            <h2>HÓA ĐƠN THANH TOÁN</h2>
+
+            <div class="form-group">
+                <label>Chọn phòng:</label>
+                <select id="invoiceRoom" onchange="updateRoomPrice()">
+                    <option value="">-- Chọn phòng --</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Giá phòng:</label>
+                <input type="number" id="price" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>Số đêm:</label>
+                <input type="number" id="nights" min="1">
+            </div>
+
+            <h3>Dịch vụ</h3>
+            <div id="serviceList"></div>
+            <button type="button" onclick="addService()">+ Thêm dịch vụ</button>
+
+            <div class="form-group">
+                <label>Tổng tiền dịch vụ:</label>
+                <input type="number" id="serviceTotal" readonly value="0">
+            </div>
+
+            <div class="form-group">
+                <label>Giảm giá:</label>
+                <input type="number" id="discount" value="0">
+            </div>
+
+            <button onclick="calculateInvoice()">Tính hóa đơn</button>
+
+            <h3>Kết quả</h3>
+
+            <table class="result-table">
+                <thead>
+                    <tr>
+                        <th>Tiền phòng</th>
+                        <th>Dịch vụ</th>
+                        <th>Thuế (10%)</th>
+                        <th>Giảm giá</th>
+                        <th>Tổng thanh toán</th>
+                    </tr>
+                </thead>
+                <tbody id="invoiceResult"></tbody>
+            </table>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        loadInvoiceRooms();
+    </script>
+
+</body>
+
+</html>
